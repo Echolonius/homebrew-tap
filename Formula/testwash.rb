@@ -1,24 +1,24 @@
 class Testwash < Formula
   desc "Fast, zero-LLM, cross-language test-weakening CI gate using tree-sitter"
   homepage "https://echolonius.github.io/testwash/"
-  version "0.16.2"
+  version "0.16.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Echolonius/testwash/releases/download/v0.16.2/testwash-macos-arm64.tar.gz"
-      sha256 "8c65a6025840675cff5d4023e23d9068d2f0d22b272cfb96813152d598d29b59"
+      url "https://github.com/Echolonius/testwash/releases/download/v0.16.3/testwash-macos-arm64.tar.gz"
+      sha256 "656b19e38f9bb93f72683fc660fbf3843e3d6eab45905d4ec5e5215b73349f3f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Echolonius/testwash/releases/download/v0.16.2/testwash-linux-x86_64.tar.gz"
-      sha256 "799492cb4f559ab2a2f8dc756a0dc379ea2aa566d2aba82c96b6d6367b32a81a"
+      url "https://github.com/Echolonius/testwash/releases/download/v0.16.3/testwash-linux-x86_64.tar.gz"
+      sha256 "c58210df83ed10de17b6c57645c5b69d39f8a53590b6afe2c366dea64997fdfc"
     end
     on_arm do
-      url "https://github.com/Echolonius/testwash/releases/download/v0.16.2/testwash-linux-aarch64.tar.gz"
-      sha256 "f0c6517c6459b42a9c3d2cf3de5e584374ed79521590d271c4d4af54835573f9"
+      url "https://github.com/Echolonius/testwash/releases/download/v0.16.3/testwash-linux-aarch64.tar.gz"
+      sha256 "74dd3a5cefb8e278084c13fd00f1fb12e1d977d66797350008ef4b4737fe1a27"
     end
   end
 
